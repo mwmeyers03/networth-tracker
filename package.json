@@ -1,7 +1,7 @@
 {
   "name": "networth-tracker",
   "version": "0.1.0",
-  "description": "Net worth simulation app with Electron desktop packaging and Gemma integrations.",
+  "description": "Offline household planning, retirement simulations and salary target analysis.",
   "author": "mwmeyers03",
   "private": true,
   "homepage": "./",
@@ -20,6 +20,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
+    "legacy": "node legacy.cjs",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",

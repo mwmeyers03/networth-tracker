@@ -29,8 +29,8 @@ const DEFAULT_GLOBALS = {
   marketReturn: 0.07,
   marketReturnStdDev: 0.15,
   inflationRate: 0.025,
-  michaelStartingSalary: 81700,
-  briannaStartingSalary: 35000,
+  michaelStartingSalary: 70000,
+  briannaStartingSalary: 50000,
   michaelSalaryGrowth: 0.03,
   briannaSalaryGrowth: 0.03,
   michael401kRate: 0.15,
@@ -45,29 +45,29 @@ const DEFAULT_GLOBALS = {
 };
 
 const DEFAULT_MICHAEL_EXPENSES = {
-  insurance: 220,
-  gas: 252,
-  food: 200,
-  dates: 160,
-  rent: 600,
+  insurance: 150,
+  gas: 100,
+  food: 350,
+  dates: 100,
+  rent: 1000,
   vacationFund: 200,
 };
 
 const DEFAULT_BRIANNA_EXPENSES = {
-  insurance: 350,
-  gas: 252,
-  food: 200,
-  car: 600,
-  rent: 150,
+  insurance: 150,
+  gas: 100,
+  food: 350,
+  car: 300,
+  rent: 1000,
   vacationFund: 200,
 };
 
 // ── Starting account balances for the first projection year ──────────────────
-const INITIAL_M401K       = 32980;
-const INITIAL_B401K       = 2800;
-const INITIAL_ROTH        = 45475;
-const INITIAL_BROKERAGE   = 130540;
-const INITIAL_SAVINGS     = 10848;
+const INITIAL_M401K       = 0;
+const INITIAL_B401K       = 0;
+const INITIAL_ROTH        = 0;
+const INITIAL_BROKERAGE   = 0;
+const INITIAL_SAVINGS     = 0;
 
 const GLOBAL_KEYS = new Set(Object.keys(DEFAULT_GLOBALS));
 const OVERRIDE_KEYS = new Set([

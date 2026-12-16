@@ -32,3 +32,14 @@ build/
 
 # Electron desktop build output
 dist/
+
+# Keep local books and exported personal data out of source control.
+private-plan.json
+PRIVATE-*
+backup*.json
+salary-target-*.csv
+risk-*.csv
+projection.csv
+transactions.csv
+balances.csv
+.env

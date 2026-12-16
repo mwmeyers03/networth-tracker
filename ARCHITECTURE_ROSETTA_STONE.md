@@ -1,3 +1,5 @@
+> Archived design of the earlier calculator. See [README](README.md) and [model conventions](FINANCE.md) for the offline planner.
+
 # Net Worth Tracker - Architecture Rosetta Stone
 
 This document is the canonical reference for how the app is structured, how the AI pipeline works, and how to extend it without breaking behavior.

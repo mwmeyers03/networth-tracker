@@ -55,21 +55,21 @@ export const globals = localStore('fire-globals', {
   cashReturn: 0.035,
   inflationRate: 0.025,
   // Starting Balances (Individual)
-  michael401kStart: 29000,
-  brianna401kStart: 7000,
-  michaelRothStart: 20000,
+  michael401kStart: 0,
+  brianna401kStart: 0,
+  michaelRothStart: 0,
   briannaRothStart: 0,
-  michaelBrokerageStart: 140000,
+  michaelBrokerageStart: 0,
   briannaBrokerageStart: 0,
-  michaelSavingsStart: 5000,
-  briannaSavingsStart: 2000,
+  michaelSavingsStart: 0,
+  briannaSavingsStart: 0,
 	michaelHsaStart: 0,
 	briannaHsaStart: 0,
 	michael529Start: 0,
 	brianna529Start: 0,
   // Salaries & Growth
-	michaelStartSalary: 81700,
-	briannaStartSalary: 35000,
+	michaelStartSalary: 70000,
+	briannaStartSalary: 50000,
 	michaelSalaryGrowth: 0.03,
 	briannaSalaryGrowth: 0.03,
   // Retirement Contributions (Individual)
@@ -130,20 +130,20 @@ export const globals = localStore('fire-globals', {
 });
 
 export const michaelExpenses = localStore('fire-michael-expenses', {
-	insurance: 220,
-	gas: 252,
-	food: 200,
-	dates: 160,
-	rent: 600,
+	insurance: 150,
+	gas: 100,
+	food: 350,
+	dates: 100,
+	rent: 1000,
 	vacationFund: 200
 });
 
 export const briannaExpenses = localStore('fire-brianna-expenses', {
-	insurance: 350,
-	gas: 252,
-	food: 200,
-	car: 600,
-	rent: 150,
+	insurance: 150,
+	gas: 100,
+	food: 350,
+	car: 300,
+	rent: 1000,
 	vacationFund: 200
 });
 
@@ -154,7 +154,7 @@ export const specialEvents = localStore('fire-special-events', [
 ]);
 
 export const salaryAdjustments = localStore('fire-salary-adjustments', {
-  // Example: { '2026': { michaelSalary: 0, briannaSalary: 35000 } }
+  // Example: { '2026': { michaelSalary: 0, briannaSalary: 50000 } }
 });
 
 // Loading indicator store (true when projections are calculating)

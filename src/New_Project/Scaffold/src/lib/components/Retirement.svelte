@@ -89,8 +89,8 @@
 
     const initialMichaelExpenses = data[0]?.mExp || 0;
     const initialBriannaExpenses = data[0]?.bExp || 0;
-    const initialMichaelSalary = 81700;
-    const initialBriannaSalary = 35000;
+    const initialMichaelSalary = 70000;
+    const initialBriannaSalary = 50000;
 
     let successCount = 0;
 
